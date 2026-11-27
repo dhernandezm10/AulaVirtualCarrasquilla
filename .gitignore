@@ -1,0 +1,29 @@
+# Local secrets and environment overrides
+.env
+.env.*
+!.env.example
+
+# Local database and Moodle runtime data
+/moodledata/
+/mariadb_data/
+/backups/
+*.sql
+*.sql.gz
+
+# Dependencies, generated files, and editor state
+/node_modules/
+/vendor/
+/dist/
+/build/
+/.vscode/
+/.idea/
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Source documents contain author metadata and contact references; review before sharing publicly.
+/Documento-proyecto.docx
+/Documento-proyecto-extraido.md

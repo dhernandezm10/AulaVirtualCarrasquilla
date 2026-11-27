@@ -1,0 +1,89 @@
+services:
+  db:
+    image: mariadb:10.11
+    restart: unless-stopped
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+    environment:
+      MARIADB_DATABASE: ${MOODLE_DB_NAME:-moodle}
+      MARIADB_USER: ${MOODLE_DB_USER:-moodle}
+      MARIADB_PASSWORD: ${MOODLE_DB_PASSWORD:?Set MOODLE_DB_PASSWORD in .env}
+      MARIADB_ROOT_PASSWORD: ${MARIADB_ROOT_PASSWORD:?Set MARIADB_ROOT_PASSWORD in .env}
+    volumes:
+      - mariadb_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+
+  moodle:
+    build:
+      context: .
+      target: moodle
+      args:
+        MOODLE_BRANCH: ${MOODLE_BRANCH:-MOODLE_405_STABLE}
+    restart: unless-stopped
+    environment:
+      MOODLE_WWWROOT: ${MOODLE_WWWROOT:-http://localhost:8080}
+      MOODLE_DB_HOST: db
+      MOODLE_DB_PORT: "3306"
+      MOODLE_DB_NAME: ${MOODLE_DB_NAME:-moodle}
+      MOODLE_DB_USER: ${MOODLE_DB_USER:-moodle}
+      MOODLE_DB_PASSWORD: ${MOODLE_DB_PASSWORD:?Set MOODLE_DB_PASSWORD in .env}
+      MOODLE_ADMIN_USER: ${MOODLE_ADMIN_USER:-admin}
+      MOODLE_ADMIN_PASSWORD: ${MOODLE_ADMIN_PASSWORD:?Set MOODLE_ADMIN_PASSWORD in .env}
+      MOODLE_ADMIN_EMAIL: ${MOODLE_ADMIN_EMAIL:?Set MOODLE_ADMIN_EMAIL in .env}
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - moodledata:/var/moodledata
+    healthcheck:
+      test: ["CMD", "php", "-r", "exit(((bool) @fsockopen('127.0.0.1', 9000)) ? 0 : 1);"]
+      interval: 10s
+      timeout: 3s
+      retries: 30
+      start_period: 180s
+
+  cron:
+    build:
+      context: .
+      target: moodle
+      args:
+        MOODLE_BRANCH: ${MOODLE_BRANCH:-MOODLE_405_STABLE}
+    restart: unless-stopped
+    environment:
+      MOODLE_WWWROOT: ${MOODLE_WWWROOT:-http://localhost:8080}
+      MOODLE_DB_HOST: db
+      MOODLE_DB_PORT: "3306"
+      MOODLE_DB_NAME: ${MOODLE_DB_NAME:-moodle}
+      MOODLE_DB_USER: ${MOODLE_DB_USER:-moodle}
+      MOODLE_DB_PASSWORD: ${MOODLE_DB_PASSWORD:?Set MOODLE_DB_PASSWORD in .env}
+      MOODLE_ADMIN_USER: ${MOODLE_ADMIN_USER:-admin}
+      MOODLE_ADMIN_PASSWORD: ${MOODLE_ADMIN_PASSWORD:?Set MOODLE_ADMIN_PASSWORD in .env}
+      MOODLE_ADMIN_EMAIL: ${MOODLE_ADMIN_EMAIL:?Set MOODLE_ADMIN_EMAIL in .env}
+      MOODLE_CRON: "1"
+    depends_on:
+      moodle:
+        condition: service_healthy
+    volumes:
+      - moodledata:/var/moodledata
+
+  nginx:
+    build:
+      context: .
+      target: nginx
+      args:
+        MOODLE_BRANCH: ${MOODLE_BRANCH:-MOODLE_405_STABLE}
+    restart: unless-stopped
+    depends_on:
+      moodle:
+        condition: service_healthy
+    ports:
+      - "${WEB_BIND_ADDRESS:-127.0.0.1}:${WEB_PORT:-8080}:80"
+
+volumes:
+  mariadb_data:
+  moodledata:

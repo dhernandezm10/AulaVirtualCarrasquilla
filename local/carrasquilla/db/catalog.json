@@ -1,0 +1,1183 @@
+{
+  "courses": [
+    [
+      "Directivos: «Software libre para la gestión institucional»",
+      "12 horas (4 semanas)",
+      "Estratégico: documentos institucionales, hojas de seguimiento y plan de adopción."
+    ],
+    [
+      "Docentes: «Software libre para la enseñanza y la planeación»",
+      "22 horas (6 semanas)",
+      "Pedagógico: planeaciones curriculares, notas, recursos didácticos y multiplicación."
+    ],
+    [
+      "Estudiantes: «Software libre en la práctica: del usuario al monitor TIC»",
+      "24 horas (6 semanas)",
+      "Práctico: trabajos académicos, producción de contenidos digitales y soporte técnico de aula."
+    ]
+  ],
+  "weeks": [
+    [
+      [
+        "1",
+        "M1 (1,5 h) y M2 (1,5 h)",
+        "Video: qué es el software libre y qué le aporta a un colegio. Lectura: las cuatro libertades y los tipos de licencia. Recorrido por el catálogo de herramientas y sus equivalentes propietarios.",
+        "Cuestionario de autoevaluación sin nota; foro de presentación."
+      ],
+      [
+        "2",
+        "M3 (1,5 h) y M4 (1,5 h)",
+        "Video: qué se necesita para instalar (hardware y USB «live»). Práctica: probar Linux Mint desde la USB sin instalar. Taller: plantillas de documentos institucionales y hojas de seguimiento en LibreOffice.",
+        "Lista de verificación práctica; entrega de un documento institucional en formato abierto (ODF)."
+      ],
+      [
+        "3",
+        "M5 (1,5 h) y M6 (1,5 h)",
+        "Lectura: Ley 1581 de 2012 y datos de menores. Video: contraseñas y copias de seguridad. Taller: borrador del Plan de Adopción y conformación del Comité Líder TIC.",
+        "Cuestionario calificado de seguridad y normatividad; foro de decisiones."
+      ],
+      [
+        "4",
+        "M6 (1,5 h) y M7 (1,5 h)",
+        "Taller: ajuste del cronograma de migración gradual. Presentación del Plan de Adopción ante los pares.",
+        "Producto final: Plan de Adopción (rúbrica 9.5.2); encuesta final."
+      ]
+    ],
+    [
+      [
+        "1",
+        "M1 (2 h) y M2 (2 h)",
+        "Videos cortos: libertades, licencias y mapa de equivalentes. Lectura: el marco TPACK aplicado a la elección de herramientas.",
+        "Pre-test; cuestionario de práctica."
+      ],
+      [
+        "2",
+        "M2 (2 h) y M3 (2 h)",
+        "Prácticas guiadas con LibreOffice y Firefox. Instalación asistida desde la USB y uso del repositorio offline.",
+        "Lista de verificación de instalación; cuestionario calificado."
+      ],
+      [
+        "3",
+        "M3 (1 h) y M4 (3 h)",
+        "Taller: planeación de clase en Writer e Impress y planilla de notas en Calc.",
+        "Entrega del borrador de una planeación de clase."
+      ],
+      [
+        "4",
+        "M4 (3 h) y M5 (1 h)",
+        "Taller: recursos didácticos con GIMP, Audacity y GCompris; consulta de Kiwix en el aula. Video: seguridad y protección de datos en el aula.",
+        "Entrega de un recurso didáctico; foro de pares."
+      ],
+      [
+        "5",
+        "M5 (1 h), M6 (2 h) y M7 (1 h)",
+        "Casos: autorización de acudientes y publicación de trabajos de menores. Taller: kit de réplica para multiplicar el aprendizaje entre pares.",
+        "Cuestionario calificado; plan de multiplicación."
+      ],
+      [
+        "6",
+        "M7 (2 h)",
+        "Taller final: ajuste del producto, revisión entre pares con rúbrica y presentación del portafolio.",
+        "Producto final (rúbrica 9.5.3); post-test; encuesta final."
+      ]
+    ],
+    [
+      [
+        "1",
+        "M1 (2 h) y M2 (2 h)",
+        "Videos y retos cortos: de usuario a usuario libre y primeros pasos con Linux. Mapa de herramientas.",
+        "Pre-test; cuestionario interactivo (H5P)."
+      ],
+      [
+        "2",
+        "M2 (3 h) y M3 (1 h)",
+        "Práctica: primeros pasos en Linux Mint, LibreOffice, Firefox y Kiwix. Video: cómo se prepara una USB de arranque.",
+        "Cuestionario de autoevaluación; reto «mi escritorio»."
+      ],
+      [
+        "3",
+        "M3 (2 h) y M4 (2 h)",
+        "Práctica guiada en sala: instalación y actualización sin Internet; primer trabajo escolar en Writer.",
+        "Lista de verificación práctica; entrega de un trabajo escolar."
+      ],
+      [
+        "4",
+        "M4 (4 h)",
+        "Retos de producción: presentaciones, hojas de cálculo, edición de imágenes con GIMP y de audio con Audacity.",
+        "Entrega de dos productos digitales en formato abierto."
+      ],
+      [
+        "5",
+        "M4 (1 h), M5 (2 h) y M6 (1 h)",
+        "Video y casos: contraseñas, navegación segura y datos personales. Fichas de soporte y rol del Monitor Estudiantil.",
+        "Cuestionario calificado; foro de casos."
+      ],
+      [
+        "6",
+        "M6 (1 h) y M7 (3 h)",
+        "Proyecto final aplicado con acompañamiento, revisión entre pares y presentación.",
+        "Producto final (rúbrica 9.5.4); post-test; encuesta final."
+      ]
+    ]
+  ],
+  "tools": [
+    [
+      "Herramienta libre",
+      "Equivalente propietario",
+      "Costo de licencia",
+      "Formatos y apertura",
+      "Operación offline"
+    ],
+    [
+      "Linux Mint / Lubuntu",
+      "Windows",
+      "Sin costo",
+      "Código abierto; imagen replicable",
+      "Completa"
+    ],
+    [
+      "LibreOffice",
+      "Microsoft Office",
+      "Sin costo",
+      "ODF (ISO/IEC 26300); abre y guarda formatos de Microsoft",
+      "Completa"
+    ],
+    [
+      "GIMP",
+      "Adobe Photoshop",
+      "Sin costo",
+      "XCF y formatos abiertos; lectura de PSD",
+      "Completa"
+    ],
+    [
+      "Audacity",
+      "Adobe Audition",
+      "Sin costo",
+      "WAV, FLAC, OGG, MP3",
+      "Completa"
+    ],
+    [
+      "Kiwix",
+      "Enciclopedias en línea o por suscripción",
+      "Sin costo",
+      "ZIM (formato abierto)",
+      "Completa"
+    ],
+    [
+      "GCompris",
+      "Suites educativas comerciales",
+      "Sin costo",
+      "Aplicación local",
+      "Completa"
+    ],
+    [
+      "Moodle (servidor)",
+      "LMS comerciales",
+      "Sin costo de licencia",
+      "Código abierto; copias .mbz",
+      "Completa en la LAN"
+    ]
+  ],
+  "rubrics": [
+    [
+      [
+        "Criterio",
+        "Bajo (1)",
+        "Básico (2)",
+        "Alto (3)",
+        "Superior (4)"
+      ],
+      [
+        "Liderazgo y política institucional",
+        "No reconoce la adopción del software libre como decisión institucional; no hay evidencia de apoyo formal.",
+        "Expresa apoyo verbal pero sin acto o compromiso formal; la política no está articulada con el PEI.",
+        "Formaliza el apoyo mediante acto administrativo o acta e incorpora la adopción en el PEI y el plan operativo.",
+        "Lidera la adopción con metas, responsables y seguimiento periódico, y la comunica a toda la comunidad educativa."
+      ],
+      [
+        "Plan de Adopción Institucional",
+        "No elabora el plan o lo entrega incompleto.",
+        "Entrega un plan con objetivos y actividades, sin cronograma, responsables ni indicadores.",
+        "Plan completo con cronograma, responsables, recursos, indicadores y fases de migración gradual.",
+        "Plan validado por el Consejo Directivo, con análisis de riesgos, presupuesto y mecanismos de actualización anual."
+      ],
+      [
+        "Gobernanza y sostenibilidad",
+        "No define estructuras de soporte.",
+        "Propone el Comité Líder TIC y los Monitores, pero sin formalizar ni asignar funciones.",
+        "Conforma formalmente el Comité Líder TIC y la red de Monitores con funciones y reuniones periódicas.",
+        "Garantiza soporte permanente: roles, rotación de monitores, presupuesto de mantenimiento y relación con aliados externos."
+      ],
+      [
+        "Protección de datos y legalidad",
+        "Desconoce las obligaciones de la Ley 1581 de 2012 y las implicaciones de licenciamiento.",
+        "Identifica las obligaciones, pero sin adoptar políticas ni formatos.",
+        "Adopta política de tratamiento de datos, formato de autorización de acudientes y registro de licencias.",
+        "Integra la política en los procesos institucionales, con responsables, revisión periódica y capacitación a la comunidad."
+      ],
+      [
+        "Uso de herramientas de gestión",
+        "Usa solo formatos o herramientas propietarias sin evidencia de transición.",
+        "Produce algunos documentos con LibreOffice, con apoyo constante.",
+        "Produce de manera autónoma actas, circulares y hojas de seguimiento en ODF y PDF.",
+        "Estandariza plantillas y flujos de trabajo institucionales y orienta a otros directivos en su uso."
+      ]
+    ],
+    [
+      [
+        "Criterio",
+        "Bajo (1)",
+        "Básico (2)",
+        "Alto (3)",
+        "Superior (4)"
+      ],
+      [
+        "Integración pedagógica (TPACK)",
+        "Las herramientas no se relacionan con objetivos de aprendizaje ni con el contenido disciplinar.",
+        "Usa las herramientas de forma instrumental, con relación débil con los objetivos.",
+        "Planea actividades en las que la herramienta apoya objetivos y contenidos específicos del área.",
+        "Diseña experiencias que transforman la actividad de aprendizaje, con coherencia entre tecnología, pedagogía y contenido."
+      ],
+      [
+        "Manejo de herramientas libres",
+        "Requiere ayuda constante para tareas básicas.",
+        "Realiza tareas básicas en Writer, Calc o Impress con apoyo ocasional.",
+        "Maneja de manera autónoma LibreOffice, Kiwix y el aula virtual en sus tareas docentes.",
+        "Combina varias herramientas (por ejemplo, Moodle, Kiwix, GIMP o GCompris) y adapta los recursos a distintos grupos."
+      ],
+      [
+        "Evaluación y seguimiento",
+        "Registra notas sin apoyo digital o con errores frecuentes.",
+        "Usa hojas de cálculo para registrar notas, sin automatizar cálculos.",
+        "Gestiona calificaciones y rúbricas en Calc o Moodle con fórmulas y retroalimentación.",
+        "Analiza resultados con tablas dinámicas o reportes del LMS y ajusta la enseñanza con base en la evidencia."
+      ],
+      [
+        "Recursos didácticos abiertos y licencias",
+        "No identifica licencias ni cita fuentes.",
+        "Usa recursos abiertos con identificación parcial de licencias.",
+        "Produce o adapta recursos con licencias libres y atribución correcta.",
+        "Publica recursos en el repositorio institucional con metadatos, licencia y autorización de uso de imagen o voz cuando corresponde."
+      ],
+      [
+        "Seguridad y datos personales",
+        "No aplica medidas básicas de seguridad ni protección de datos de estudiantes.",
+        "Aplica medidas básicas de contraseñas, pero con dudas sobre el tratamiento de datos de menores.",
+        "Aplica la política institucional, maneja roles en el aula virtual y solicita autorizaciones cuando corresponde.",
+        "Orienta a estudiantes y a pares en buenas prácticas de seguridad y protección de datos."
+      ],
+      [
+        "Multiplicación y liderazgo entre pares",
+        "No comparte lo aprendido.",
+        "Comparte de manera informal con algún colega.",
+        "Realiza al menos una sesión de réplica a pares con material documentado.",
+        "Mantiene una comunidad de práctica docente y acompaña a otros en la integración de las herramientas."
+      ]
+    ],
+    [
+      [
+        "Criterio",
+        "Bajo (1)",
+        "Básico (2)",
+        "Alto (3)",
+        "Superior (4)"
+      ],
+      [
+        "Dominio operativo del entorno",
+        "No logra iniciar sesión ni gestionar archivos sin ayuda.",
+        "Gestiona archivos y programas básicos con apoyo ocasional.",
+        "Navega el sistema, organiza archivos, usa memorias USB y el aula virtual de manera autónoma.",
+        "Instala y configura aplicaciones del catálogo desde el repositorio local y explica el proceso a otros."
+      ],
+      [
+        "Producción de contenidos",
+        "El producto es incompleto o no cumple el propósito.",
+        "El producto cumple parcialmente: contenido básico y formato poco cuidado.",
+        "Produce documentos, presentaciones, imágenes o audio con calidad y coherencia con el propósito.",
+        "Produce contenidos originales, bien estructurados, con atribución de fuentes y uso creativo de varias herramientas."
+      ],
+      [
+        "Búsqueda y uso crítico de información",
+        "Copia información sin verificar ni citar.",
+        "Consulta fuentes con apoyo, con citas incompletas.",
+        "Selecciona, contrasta y cita fuentes (por ejemplo, Kiwix y otros materiales) con criterio.",
+        "Evalúa la confiabilidad de las fuentes, sintetiza y reconoce las limitaciones de la información disponible sin conexión."
+      ],
+      [
+        "Ciudadanía digital y seguridad",
+        "Comparte datos o credenciales de manera insegura.",
+        "Conoce normas básicas, pero no las aplica de manera consistente.",
+        "Aplica prácticas seguras: contraseñas robustas, respeto por la privacidad propia y ajena y por los derechos de autor.",
+        "Promueve prácticas seguras entre compañeros y reconoce los derechos asociados a los datos personales."
+      ],
+      [
+        "Colaboración y autonomía",
+        "Trabaja de forma aislada o depende totalmente del docente.",
+        "Colabora si se le solicita; avanza con instrucciones detalladas.",
+        "Colabora de manera efectiva, cumple tareas y plazos y resuelve problemas comunes.",
+        "Coordina el equipo, documenta su proceso y aprende por sí mismo nuevos usos de las herramientas."
+      ],
+      [
+        "Soporte técnico de aula (Monitores)",
+        "No participa en el soporte.",
+        "Apoya tareas sencillas con supervisión.",
+        "Resuelve incidencias frecuentes siguiendo las fichas y registra el caso en la bitácora.",
+        "Diagnostica fallas, entrena a nuevos Monitores y contribuye a mejorar las fichas de soporte."
+      ]
+    ]
+  ],
+  "indicators": [
+    [
+      [
+        "Indicador",
+        "Definición o fórmula",
+        "Meta propuesta",
+        "Fuente de verificación"
+      ],
+      [
+        "Asistencia",
+        "(Sesiones asistidas ÷ sesiones programadas) × 100",
+        "≥ 80 %",
+        "Registros de asistencia"
+      ],
+      [
+        "Plan de Adopción aprobado",
+        "Plan formalizado mediante acto administrativo o acta del Consejo Directivo",
+        "Aprobado antes del cierre de la Fase 4",
+        "Documento y acta"
+      ],
+      [
+        "Estructuras de soporte",
+        "Comité Líder TIC conformado y red de Monitores designada",
+        "Comité con acta y al menos un Monitor por cada grupo del piloto",
+        "Actas y listados"
+      ],
+      [
+        "Documentos en formatos abiertos",
+        "(Documentos nuevos en ODF/PDF ÷ documentos nuevos totales) × 100, en las últimas cuatro semanas del piloto",
+        "≥ 80 %",
+        "Muestra de documentos y archivos institucionales"
+      ],
+      [
+        "Cumplimiento de datos personales",
+        "Política de tratamiento publicada y autorización de acudientes diligenciada",
+        "100 % de los estudiantes del piloto",
+        "Política, formatos y archivo"
+      ],
+      [
+        "Percepción de adopción",
+        "Promedio de utilidad, esfuerzo y condiciones facilitadoras en la encuesta final",
+        "≥ 4,0 sobre 5,0",
+        "Encuesta final"
+      ],
+      [
+        "Variación de apropiación",
+        "Media de la encuesta final menos media de la encuesta inicial",
+        "≥ + 0,5 puntos (escala 1-5)",
+        "Encuestas inicial y final"
+      ]
+    ],
+    [
+      [
+        "Indicador",
+        "Definición o fórmula",
+        "Meta propuesta",
+        "Fuente de verificación"
+      ],
+      [
+        "Asistencia",
+        "(Sesiones asistidas ÷ sesiones programadas) × 100",
+        "≥ 80 %",
+        "Registros de asistencia"
+      ],
+      [
+        "Entrega del producto final",
+        "(Docentes con producto final entregado ÷ docentes inscritos) × 100",
+        "≥ 80 %",
+        "Productos y portafolio"
+      ],
+      [
+        "Evidencias por módulo",
+        "Promedio de módulos con evidencia completa por docente",
+        "≥ 80 % de los módulos",
+        "Portafolio"
+      ],
+      [
+        "Ganancia normalizada de aprendizaje",
+        "g = (post − pre) ÷ (100 − pre), con puntajes porcentuales del grupo (Hake, 1998)",
+        "g ≥ 0,30 (ganancia media o superior)",
+        "Pre-test y post-test"
+      ],
+      [
+        "Significancia de la mejora",
+        "Prueba de Wilcoxon de rangos con signo (o t pareada si hay normalidad) y tamaño del efecto",
+        "p < 0,05 y efecto mediano o mayor (r ≥ 0,30)",
+        "Pre-test y post-test"
+      ],
+      [
+        "Calidad del producto",
+        "Docentes en nivel Alto o Superior de la rúbrica",
+        "≥ 75 %",
+        "Rúbrica de producto final"
+      ],
+      [
+        "Integración en el aula",
+        "Planeaciones o sesiones con herramientas libres en las 4 a 8 semanas posteriores",
+        "≥ 2 por docente",
+        "Planeaciones y observación"
+      ],
+      [
+        "Multiplicación",
+        "Sesiones de réplica realizadas a pares",
+        "≥ 1 por docente",
+        "Actas y listados"
+      ],
+      [
+        "Satisfacción",
+        "Respuestas favorables (4 o 5) en la encuesta final",
+        "≥ 80 %",
+        "Encuesta final"
+      ]
+    ],
+    [
+      [
+        "Indicador",
+        "Definición o fórmula",
+        "Meta propuesta",
+        "Fuente de verificación"
+      ],
+      [
+        "Asistencia",
+        "(Sesiones asistidas ÷ sesiones programadas) × 100",
+        "≥ 80 %",
+        "Registros de asistencia"
+      ],
+      [
+        "Entrega del producto final",
+        "(Estudiantes con producto final entregado ÷ estudiantes inscritos) × 100",
+        "≥ 80 %",
+        "Productos y portafolio"
+      ],
+      [
+        "Ganancia normalizada de aprendizaje",
+        "g = (post − pre) ÷ (100 − pre) del grupo (Hake, 1998)",
+        "g ≥ 0,30",
+        "Pre-test y post-test"
+      ],
+      [
+        "Significancia de la mejora",
+        "Prueba de Wilcoxon (o t pareada) y tamaño del efecto",
+        "p < 0,05 y r ≥ 0,30",
+        "Pre-test y post-test"
+      ],
+      [
+        "Calidad del producto",
+        "Estudiantes en nivel Alto o Superior de la rúbrica",
+        "≥ 70 %",
+        "Rúbrica de producto final"
+      ],
+      [
+        "Autonomía técnica",
+        "Estudiantes que completan una tarea práctica de instalación o configuración sin ayuda",
+        "≥ 70 %",
+        "Lista de verificación práctica"
+      ],
+      [
+        "Monitores Estudiantiles",
+        "Estudiantes formados y activos en soporte de aula",
+        "Al menos uno por grupo del piloto",
+        "Bitácora y listados"
+      ],
+      [
+        "Uso responsable de datos",
+        "Casos de publicación de datos, imágenes o audios sin autorización",
+        "0 casos",
+        "Bitácora e informe del Comité"
+      ],
+      [
+        "Satisfacción",
+        "Respuestas favorables (4 o 5) en la encuesta final",
+        "≥ 80 %",
+        "Encuesta final"
+      ]
+    ]
+  ],
+  "modules": [
+    [
+      "Módulo",
+      "Directivos (12 h)",
+      "Docentes (22 h)",
+      "Estudiantes (24 h)"
+    ],
+    [
+      "M1. Contextualización",
+      "1,5 h",
+      "2 h",
+      "2 h"
+    ],
+    [
+      "M2. Tipos de aplicaciones",
+      "1,5 h",
+      "4 h",
+      "5 h"
+    ],
+    [
+      "M3. Instalaciones",
+      "1,5 h",
+      "3 h",
+      "3 h"
+    ],
+    [
+      "M4. Uso aplicado por perfil",
+      "1,5 h",
+      "6 h",
+      "7 h"
+    ],
+    [
+      "M5. Seguridad y ciudadanía digital",
+      "1,5 h",
+      "2 h",
+      "2 h"
+    ],
+    [
+      "M6. Adopción y sostenibilidad",
+      "3 h",
+      "2 h",
+      "2 h"
+    ],
+    [
+      "M7. Proyecto y evaluación",
+      "1,5 h",
+      "3 h",
+      "3 h"
+    ],
+    [
+      "Total",
+      "12 h",
+      "22 h",
+      "24 h"
+    ]
+  ],
+  "roles": [
+    [
+      "Aspecto",
+      "Directivos (12 h)",
+      "Docentes (22 h)",
+      "Estudiantes (24 h)"
+    ],
+    [
+      "Necesidad principal",
+      "Decidir, formalizar y hacer seguimiento con poco tiempo disponible.",
+      "Planear, enseñar y evaluar con las herramientas; replicar a pares.",
+      "Aprender haciendo, producir contenidos y apoyar el soporte de aula."
+    ],
+    [
+      "Pantalla de inicio",
+      "Tablero de adopción: asistencia, avance por módulo, productos entregados y estado del plan.",
+      "Mi ruta, siguiente actividad, plantillas de planeación y calendario de sesiones.",
+      "Mi ruta con insignias, siguiente actividad, entregas pendientes y acceso a Kiwix."
+    ],
+    [
+      "Ritmo y formato",
+      "Sesiones breves y contenidos concisos; materiales de consulta en una página; plantillas listas para completar.",
+      "Mezcla de práctica guiada y trabajo autónomo; recursos reutilizables y banco de ejemplos.",
+      "Retos cortos y secuenciales; práctica guiada en sala; proyecto aplicado con acompañamiento."
+    ],
+    [
+      "Actividades predominantes",
+      "Libro y lección; tarea de entrega del Plan de Adopción; encuesta; foro de decisiones.",
+      "Lección, taller de planeación, cuestionario, tarea con rúbrica, foro de pares.",
+      "Lección interactiva (H5P), cuestionarios de autoevaluación, tarea con rúbrica, glosario, foro."
+    ],
+    [
+      "Evaluación en la plataforma",
+      "Encuesta inicial y final; rúbrica del Plan de Adopción; lista de verificación.",
+      "Pre-test y post-test; portafolio; rúbrica de producto final.",
+      "Pre-test y post-test; portafolio; rúbrica de producto; lista de verificación práctica."
+    ],
+    [
+      "Elementos de apoyo",
+      "Resumen ejecutivo por módulo y lista de verificación normativa.",
+      "Kit de réplica para multiplicación entre pares.",
+      "Fichas paso a paso y acceso a los Monitores de aula."
+    ],
+    [
+      "Indicadores extraíbles",
+      "Asistencia, plan aprobado, percepción y variación de apropiación (tabla 11).",
+      "Entrega del producto, ganancia de aprendizaje y multiplicación (tabla 13).",
+      "Entrega, ganancia, autonomía técnica y Monitores (tabla 15)."
+    ]
+  ],
+  "technical": [
+    [
+      [
+        "Capa",
+        "Componentes",
+        "Responsabilidades"
+      ],
+      [
+        "Presentación",
+        "Navegador web (Firefox) y Moodle App; tema responsive basado en el tema Boost, con identidad institucional.",
+        "Interfaz adaptable a computador, tableta y teléfono; accesibilidad; sin dependencias de CDN ni de fuentes externas."
+      ],
+      [
+        "Aplicación",
+        "Nginx (o Apache) + PHP-FPM; núcleo de Moodle y plugins mínimos; tareas programadas (cron); servicios web habilitados para la aplicación móvil.",
+        "Lógica de cursos, usuarios, roles, actividades, evaluación y reportes; atención de solicitudes HTTPS."
+      ],
+      [
+        "Datos",
+        "Base de datos relacional (MariaDB o PostgreSQL); directorio de datos de Moodle (moodledata) fuera de la raíz web; caché local.",
+        "Persistencia de usuarios, cursos, calificaciones y registros; almacenamiento de archivos; caché para reducir lecturas."
+      ],
+      [
+        "Servicios de soporte",
+        "dnsmasq (DHCP/DNS), chrony (hora), kiwix-serve, apt-cacher-ng, rsync/restic, ClamAV (opcional).",
+        "Resolución de nombres, sincronización horaria, biblioteca offline, espejo de paquetes, respaldo y análisis antivirus de archivos cargados."
+      ],
+      [
+        "Infraestructura",
+        "Servidor Linux, red local aislada, UPS y almacenamiento de respaldo.",
+        "Disponibilidad física, energía y continuidad."
+      ]
+    ],
+    [
+      [
+        "Elemento",
+        "Especificación propuesta",
+        "Notas de configuración"
+      ],
+      [
+        "Sistema operativo",
+        "Ubuntu Server LTS o Debian estable, 64 bits, instalación mínima",
+        "Actualizaciones de seguridad automáticas (unattended-upgrades) desde el espejo local; sin entorno gráfico."
+      ],
+      [
+        "Servidor web",
+        "Nginx con PHP-FPM (LEMP); Apache como alternativa (LAMP)",
+        "Un solo sitio virtual HTTPS; redirección de HTTP a HTTPS; límites de tamaño de carga ajustados a los recursos del curso; ocultar la versión del servidor."
+      ],
+      [
+        "PHP",
+        "Versión compatible con la edición de Moodle, con las extensiones requeridas (intl, mbstring, xml, zip, gd, curl, sodium, entre otras) y OPcache activo",
+        "Parámetros de memoria y tiempo de ejecución ajustados; max_input_vars según la documentación de Moodle; expose_php desactivado."
+      ],
+      [
+        "Base de datos",
+        "MariaDB (opción por defecto) o PostgreSQL, con codificación utf8mb4",
+        "Usuario de aplicación con privilegios mínimos sobre su base; acceso solo desde localhost; parámetros de memoria dimensionados a la RAM del servidor."
+      ],
+      [
+        "LMS",
+        "Moodle, versión LTS vigente, con paquete de idioma en español",
+        "Registro de usuarios abierto deshabilitado; cuentas creadas por carga masiva (CSV); actualizaciones de versiones menores en cada ventana de sincronización."
+      ],
+      [
+        "Caché y colas",
+        "OPcache, caché de aplicación de Moodle en disco o memoria local; cron cada minuto",
+        "No se requieren servicios externos de caché para la escala del piloto."
+      ],
+      [
+        "Discos",
+        "Disco SSD con partición separada para moodledata y para el repositorio; segundo disco para respaldo",
+        "Permisos restrictivos; cifrado de disco para respaldos externos (LUKS)."
+      ],
+      [
+        "Multimedia y contenido",
+        "Contenido H5P, SCORM, libros, lecciones y archivos locales; video en formatos abiertos",
+        "Sin incrustaciones de sitios externos; archivos pesados optimizados antes de cargar."
+      ]
+    ],
+    [
+      [
+        "Rol",
+        "Quién lo ejerce",
+        "Capacidades principales"
+      ],
+      [
+        "Administrador del sistema",
+        "Coordinador técnico del proyecto y un suplente del Comité Líder TIC",
+        "Configuración del servidor y de Moodle, actualizaciones, respaldos, gestión de plugins y de usuarios."
+      ],
+      [
+        "Gestor de cursos",
+        "Comité Líder TIC",
+        "Crear y duplicar cursos desde plantillas, matricular cohortes, gestionar categorías."
+      ],
+      [
+        "Docente editor",
+        "Docentes y capacitadores del piloto",
+        "Editar contenidos y actividades de sus cursos, calificar y retroalimentar."
+      ],
+      [
+        "Directivo (rol de supervisión)",
+        "Rectoría y coordinaciones",
+        "Ver reportes de asistencia, finalización y calificaciones agregadas, sin editar cursos ni ver datos innecesarios de otros perfiles."
+      ],
+      [
+        "Monitor de aula",
+        "Estudiantes formados como Monitores",
+        "Acceso a fichas de soporte y a la bitácora de incidencias; sin acceso a calificaciones de otros."
+      ],
+      [
+        "Estudiante",
+        "Estudiantes participantes",
+        "Realizar actividades, entregar productos y consultar su progreso."
+      ]
+    ],
+    [
+      [
+        "Capa",
+        "Control",
+        "Riesgo que mitiga"
+      ],
+      [
+        "Red",
+        "Red local aislada y sin enrutamiento hacia Internet por defecto; cortafuegos (ufw o nftables) que solo permite los puertos requeridos; Wi-Fi con WPA2 o WPA3 y clave institucional; aislamiento de clientes en el punto de acceso.",
+        "Acceso no autorizado y movimiento lateral entre equipos."
+      ],
+      [
+        "Transporte",
+        "HTTPS obligatorio con certificado emitido por una autoridad certificadora (CA) local; TLS actualizado; cabeceras de seguridad (HSTS, X-Content-Type-Options, X-Frame-Options o CSP).",
+        "Interceptación de credenciales y suplantación del servidor."
+      ],
+      [
+        "Servidor",
+        "Acceso SSH solo con llaves y sin usuario root; fail2ban; actualizaciones automáticas de seguridad; AppArmor; servicios mínimos; auditoría del sistema con herramientas como Lynis.",
+        "Compromiso del sistema operativo y fuerza bruta."
+      ],
+      [
+        "Aplicación",
+        "Política de contraseñas robusta; bloqueo tras intentos fallidos; sin registro abierto; roles de mínimo privilegio; tiempo de expiración de sesión; restricción de tipos y tamaños de archivo; análisis con ClamAV de archivos cargados; informe de resumen de seguridad (Security overview) de Moodle revisado en cada actualización.",
+        "Inyección, autenticación débil, carga de archivos maliciosos y control de acceso deficiente."
+      ],
+      [
+        "Base de datos",
+        "Usuario con privilegios mínimos; escucha solo en localhost; copias cifradas; sin credenciales en el repositorio ni en archivos públicos.",
+        "Exfiltración y alteración de datos."
+      ],
+      [
+        "Datos personales",
+        "Minimización (solo los datos necesarios para la ruta); autorización de acudientes; uso de las herramientas de privacidad de Moodle para consulta, exportación y eliminación; política de retención; cifrado de respaldos.",
+        "Tratamiento indebido de datos de menores (Ley 1581 de 2012)."
+      ],
+      [
+        "Continuidad y auditoría",
+        "Respaldos 3-2-1 con restauración probada; registros de acceso y de administración conservados; plan de respuesta a incidentes con responsables y contactos.",
+        "Pérdida de información e imposibilidad de investigar incidentes."
+      ]
+    ],
+    [
+      [
+        "Modo",
+        "Condición",
+        "Funcionamiento"
+      ],
+      [
+        "1. LAN aislada (modo base)",
+        "Sin Internet; red local activa",
+        "Estudiantes, docentes y directivos acceden al aula virtual, a la biblioteca Kiwix y a los documentos desde la sala de sistemas o por Wi-Fi local. Es el modo de referencia para el piloto."
+      ],
+      [
+        "2. Híbrido",
+        "LAN activa e Internet intermitente",
+        "El servidor descarga actualizaciones y contenido nuevo en las ventanas de conexión; los usuarios no dependen de ese enlace. Mientras dura la ventana y bajo control del administrador, pueden habilitarse servicios opcionales como el correo saliente."
+      ],
+      [
+        "3. Dispositivo móvil con descarga",
+        "Usuario con Moodle App conectado a la LAN y luego sin red",
+        "El usuario descarga cursos mientras está en la red local y completa ciertas actividades sin conexión; los cambios se sincronizan al volver a la LAN. La disponibilidad por tipo de actividad depende de la versión de la aplicación."
+      ]
+    ],
+    [
+      [
+        "Aspecto",
+        "Ajuste",
+        "Motivo"
+      ],
+      [
+        "Verificación automática de actualizaciones y registro del sitio",
+        "Desactivar; las actualizaciones se aplican en la ventana de sincronización",
+        "Evita intentos de conexión externa y demoras."
+      ],
+      [
+        "Avatares y servicios externos (por ejemplo, Gravatar)",
+        "Desactivar",
+        "Evita solicitudes externas y fuga de datos de usuarios."
+      ],
+      [
+        "Contenido incrustado de sitios externos (video, mapas)",
+        "Sustituir por archivos locales o enlaces al repositorio",
+        "Garantiza que el contenido cargue sin Internet."
+      ],
+      [
+        "Fuentes, íconos y bibliotecas de interfaz",
+        "Usar las incluidas en el servidor; no cargar desde CDN",
+        "Interfaz completa sin conexión."
+      ],
+      [
+        "Correo electrónico y notificaciones",
+        "Usar mensajes y notificaciones internas; el correo se activa solo en modo híbrido",
+        "No hay servidor de correo accesible en la LAN aislada."
+      ],
+      [
+        "Hora y zona horaria",
+        "Servidor y clientes con zona America/Bogota y sincronización local",
+        "Consistencia en plazos y evaluaciones."
+      ],
+      [
+        "Servicios web móviles",
+        "Habilitar y probar con la CA institucional",
+        "La aplicación móvil requiere validar el certificado: si el dispositivo no confía en la CA, se usa el navegador."
+      ]
+    ],
+    [
+      [
+        "Etapa",
+        "Actividades",
+        "Responsable",
+        "Entregable / criterio de salida"
+      ],
+      [
+        "D0. Preparación",
+        "Diagnóstico del espacio físico, energía y equipos; definición del sitio del servidor (con acceso restringido); adquisición o adecuación de servidor, switch, punto de acceso, UPS y discos; descarga de ISO, paquetes, Moodle, plugins y ZIM al repositorio; aprobaciones de rectoría.",
+        "Coordinador técnico; Rectoría",
+        "Inventario, lista de materiales, repositorio inicial verificado con sumas SHA-256."
+      ],
+      [
+        "D1. Instalación del servidor",
+        "Instalar el sistema operativo; particionar y cifrar discos de respaldo; configurar usuario administrador y SSH por llaves; activar cortafuegos; instalar Nginx, PHP-FPM y MariaDB; configurar chrony.",
+        "Coordinador técnico",
+        "Servidor accesible, actualizado, con línea base de seguridad."
+      ],
+      [
+        "D2. Red local",
+        "Asignar direcciones y rangos; configurar dnsmasq (DHCP/DNS); instalar el switch y el punto de acceso; cablear la sala; emitir la CA institucional y el certificado del servidor; instalar la CA en los equipos.",
+        "Coordinador técnico; Monitores",
+        "Todos los equipos resuelven el nombre del aula virtual y validan HTTPS."
+      ],
+      [
+        "D3. Instalación del LMS",
+        "Crear la base de datos; instalar Moodle; configurar cron; aplicar los ajustes para operar sin Internet (tabla 23); instalar el tema y el paquete de idioma; crear roles y categorías.",
+        "Coordinador técnico",
+        "Aula virtual operativa con roles y ajustes offline."
+      ],
+      [
+        "D4. Seguridad y respaldo",
+        "Aplicar los controles de la tabla 20; configurar respaldos diarios y semanales; probar una restauración; configurar kiwix-serve y apt-cacher-ng; custodiar las credenciales administrativas en un sobre sellado bajo responsabilidad de Rectoría.",
+        "Coordinador técnico; Comité Líder TIC",
+        "Informe de seguridad y respaldo restaurado con éxito."
+      ],
+      [
+        "D5. Carga de la Guía y de los cursos",
+        "Crear las tres rutas desde plantillas; cargar la Guía Institucional en PDF, fichas, plantillas ODF y rúbricas; configurar finalización de actividades y acceso condicional; crear cuentas por CSV con autorizaciones de acudientes; cargar bancos de preguntas de pre-test y post-test.",
+        "Equipo de diseño instruccional; Comité Líder TIC",
+        "Tres cursos publicados y validados por un revisor."
+      ],
+      [
+        "D6. Pruebas",
+        "Pruebas funcionales, de carga, de seguridad y de usabilidad (tabla 28); corrección de hallazgos.",
+        "Coordinador técnico; docentes piloto",
+        "Informe de pruebas con criterios de aceptación cumplidos."
+      ],
+      [
+        "D7. Puesta en marcha y traspaso",
+        "Capacitación de administradores y Monitores; entrega del manual de operación; plan de mantenimiento y soporte; acta de recibo por Rectoría.",
+        "Coordinador técnico; Rectoría",
+        "Acta de entrega y calendario de mantenimiento."
+      ]
+    ],
+    [
+      [
+        "Tipo de prueba",
+        "Escenario",
+        "Métrica",
+        "Criterio de aceptación propuesto"
+      ],
+      [
+        "Funcional",
+        "Recorrido completo de cada rol: acceso, actividad, entrega, calificación y reporte",
+        "Casos aprobados",
+        "100 % de los casos críticos aprobados"
+      ],
+      [
+        "Carga: inicio de sesión",
+        "40 usuarios ingresan casi al mismo tiempo (inicio de clase)",
+        "Tiempo de respuesta (percentil 95); errores",
+        "≤ 3 s y < 1 % de errores"
+      ],
+      [
+        "Carga: evaluación",
+        "40 estudiantes presentan un cuestionario de 20 preguntas simultáneamente",
+        "Tiempo de respuesta; errores; CPU y memoria",
+        "≤ 3 s; sin errores; CPU < 75 % y sin uso de intercambio (swap)"
+      ],
+      [
+        "Carga: archivos",
+        "20 usuarios descargan un archivo de 20 MB y 20 consultan Kiwix",
+        "Tasa de transferencia; tiempos",
+        "Sin cortes; tiempos estables"
+      ],
+      [
+        "Resistencia",
+        "Carga moderada continua durante 2 a 4 horas",
+        "Estabilidad; fugas de memoria",
+        "Sin degradación sostenida"
+      ],
+      [
+        "Seguridad",
+        "Revisión de configuración (Lynis, informe de seguridad de Moodle), escaneo de puertos y análisis de vulnerabilidades web con herramientas de código abierto",
+        "Hallazgos críticos y altos",
+        "0 hallazgos críticos; altos con plan de corrección"
+      ],
+      [
+        "Resiliencia",
+        "Corte de energía simulado; restauración desde respaldo",
+        "Tiempo de recuperación; integridad",
+        "Recuperación ≤ 4 h y datos íntegros"
+      ],
+      [
+        "Usabilidad",
+        "Prueba con 5 usuarios por perfil y escala SUS",
+        "Éxito de tareas; puntuación SUS",
+        "≥ 80 % de éxito y SUS ≥ 68"
+      ]
+    ]
+  ],
+  "details": [
+    [
+      [
+        "Linux Mint (ediciones Cinnamon, MATE y Xfce) — sistema operativo",
+        "Linux Mint (ediciones Cinnamon, MATE y Xfce) — sistema operativo"
+      ],
+      [
+        "Licencia",
+        "Software libre (GNU GPL y otras licencias libres de sus componentes); distribución basada en Ubuntu LTS."
+      ],
+      [
+        "Equivalente propietario",
+        "Microsoft Windows."
+      ],
+      [
+        "Requisitos de referencia",
+        "Arquitectura de 64 bits; mínimo de 2 GB de RAM (4 GB recomendados) y 20 GB de disco; la edición Xfce es la más ligera para equipos antiguos."
+      ],
+      [
+        "Funciones clave",
+        "Modo live desde USB para probar sin instalar; instalador gráfico; gestor de software y de actualizaciones; Timeshift para instantáneas de restauración del sistema; códecs multimedia incluidos; entorno de escritorio de uso intuitivo para usuarios que provienen de Windows."
+      ],
+      [
+        "Uso por perfil",
+        "Directivos: equipo de gestión con documentos en formatos abiertos. Docentes: equipo de planeación y aula. Estudiantes: sala de cómputo y soporte técnico por Monitores."
+      ],
+      [
+        "Justificación frente al software propietario",
+        "Elimina el costo de licencias por equipo y el riesgo asociado a software sin licencia; prolonga la vida útil de equipos que los sistemas propietarios recientes no soportan con fluidez; reduce la exposición a malware dirigido a Windows; su ciclo de soporte LTS facilita la planeación a varios años; y permite replicar la instalación en múltiples equipos a partir de una imagen o USB sin restricciones de licenciamiento."
+      ],
+      [
+        "Limitaciones y mitigación",
+        "Compatibilidad parcial con algunos periféricos o tarjetas Wi-Fi: verificar en modo live durante el diagnóstico. Software propietario específico no disponible: usar alternativas libres o, de ser indispensable, una máquina virtual o arranque dual temporal. Familiaridad con Windows: fichas de equivalencias y práctica guiada."
+      ],
+      [
+        "Alternativa",
+        "Lubuntu (escritorio LXQt) para equipos de muy bajos recursos."
+      ]
+    ],
+    [
+      [
+        "LibreOffice — suite ofimática",
+        "LibreOffice — suite ofimática"
+      ],
+      [
+        "Licencia",
+        "Licencia pública de Mozilla (MPL 2.0); desarrollada por The Document Foundation."
+      ],
+      [
+        "Equivalente propietario",
+        "Microsoft Office (Word, Excel, PowerPoint, Access)."
+      ],
+      [
+        "Requisitos de referencia",
+        "Opera en equipos modestos; del orden de 512 MB de RAM recomendados y un espacio de instalación de aproximadamente 1,5 GB."
+      ],
+      [
+        "Componentes",
+        "Writer (procesador de texto), Calc (hojas de cálculo), Impress (presentaciones), Draw (diagramas), Base (bases de datos) y Math (fórmulas)."
+      ],
+      [
+        "Funciones clave",
+        "Formato nativo OpenDocument (ODF, norma ISO/IEC 26300); lectura y escritura de archivos .docx, .xlsx y .pptx; exportación a PDF y PDF/A; formularios, plantillas, estilos y tablas de contenido; en Calc, validación de datos, tablas dinámicas, formato condicional y fórmulas para seguimiento y calificaciones; diccionarios y corrector en español."
+      ],
+      [
+        "Uso por perfil",
+        "Directivos: actas, circulares, plan de adopción, hojas de seguimiento. Docentes: planeaciones, guías, evaluaciones, registro de notas. Estudiantes: trabajos escritos, presentaciones y hojas de cálculo."
+      ],
+      [
+        "Justificación frente al software propietario",
+        "Sin costos de licencia ni suscripciones; formato abierto que garantiza acceso a los documentos a largo plazo, sin depender de un proveedor; cumple el principio de neutralidad tecnológica y facilita la interoperabilidad con entidades públicas; funciona sin conexión y sin cuentas de usuario, lo cual evita la transferencia de datos de menores a servicios externos."
+      ],
+      [
+        "Limitaciones y mitigación",
+        "Pueden presentarse diferencias de maquetación al abrir documentos complejos creados en Microsoft Office: guardar en ODF como formato institucional, exportar a PDF para circulación externa y realizar pruebas de compatibilidad previas. Macros de VBA: se deben revisar o rehacer en Basic/Python y se recomienda deshabilitar macros de origen desconocido."
+      ]
+    ],
+    [
+      [
+        "GIMP — edición de imágenes",
+        "GIMP — edición de imágenes"
+      ],
+      [
+        "Licencia",
+        "GNU GPL v3 o posterior."
+      ],
+      [
+        "Equivalente propietario",
+        "Adobe Photoshop."
+      ],
+      [
+        "Requisitos de referencia",
+        "Se recomiendan al menos 4 GB de RAM para trabajar con imágenes de alta resolución; funciona en equipos de gama media."
+      ],
+      [
+        "Funciones clave",
+        "Capas, máscaras, selecciones y canales; retoque y corrección de color; filtros y efectos; edición de formatos PNG, JPEG, WebP, TIFF y lectura de PSD; formato nativo XCF; automatización con Script-Fu y Python; versión 3.x con interfaz renovada y filtros no destructivos."
+      ],
+      [
+        "Uso por perfil",
+        "Directivos: piezas gráficas institucionales y retoque de fotografías. Docentes: material didáctico visual. Estudiantes: afiches, infografías, edición de fotografías y recursos para proyectos."
+      ],
+      [
+        "Justificación frente al software propietario",
+        "Evita el costo de suscripciones de software gráfico profesional, tiene funcionalidades suficientes para las necesidades escolares y comparte la lógica de trabajo por capas, lo que permite transferir las competencias adquiridas a otras herramientas; su operación sin cuenta de usuario evita sincronizaciones automáticas con servicios externos."
+      ],
+      [
+        "Limitaciones y mitigación",
+        "Curva de aprendizaje inicial y soporte parcial de ciertos flujos de impresión profesional (por ejemplo, CMYK) y de archivos PSD complejos. Se mitiga con fichas de tareas frecuentes y con el uso complementario de Inkscape (gráficos vectoriales) cuando se requiera."
+      ]
+    ],
+    [
+      [
+        "Audacity — grabación y edición de audio",
+        "Audacity — grabación y edición de audio"
+      ],
+      [
+        "Licencia",
+        "GNU GPL (v2 o posterior; las versiones 3.x bajo GPL v3)."
+      ],
+      [
+        "Equivalente propietario",
+        "Adobe Audition y editores de audio comerciales."
+      ],
+      [
+        "Requisitos de referencia",
+        "Requisitos modestos; funciona con 2 GB de RAM y se beneficia de almacenamiento rápido para proyectos largos."
+      ],
+      [
+        "Funciones clave",
+        "Grabación multipista; edición, mezcla y normalización; reducción de ruido; efectos y filtros; exportación a WAV, FLAC, OGG y MP3; formato de proyecto propio (.aup3)."
+      ],
+      [
+        "Uso por perfil",
+        "Directivos: mensajes institucionales y registro de reuniones. Docentes: materiales de audio y evaluación oral. Estudiantes: pódcast, emisora escolar y registro de tradición oral y música regional como parte de proyectos de patrimonio local."
+      ],
+      [
+        "Justificación frente al software propietario",
+        "Brinda las funciones esenciales de producción sonora escolar sin costo de licencia, permite crear y conservar recursos propios del territorio (relatos orales, música, entrevistas a mayores) y fomenta competencias de comunicación y producción de contenidos sin requerir equipos de alto rendimiento."
+      ],
+      [
+        "Limitaciones y mitigación",
+        "No es un editor profesional de masterización ni de MIDI; su flujo de edición es en gran medida basado en clips. Para los fines educativos resulta suficiente. Se recomienda conservar los originales sin modificar y documentar autoría y licencia, con autorización de uso de voz cuando se involucren menores."
+      ]
+    ],
+    [
+      [
+        "Kiwix — enciclopedias y bibliotecas sin conexión",
+        "Kiwix — enciclopedias y bibliotecas sin conexión"
+      ],
+      [
+        "Licencia",
+        "GNU GPL v3; proyecto sin ánimo de lucro."
+      ],
+      [
+        "Equivalente propietario",
+        "Enciclopedias y bases de datos en línea o por suscripción; acceso a Internet como requisito."
+      ],
+      [
+        "Requisitos de referencia",
+        "Lector disponible para Linux, Windows, Android y otros sistemas; el almacenamiento depende de los contenidos: desde megabytes hasta decenas de gigabytes según el recurso y la variante (con o sin imágenes). Debe medirse antes de seleccionar los ZIM."
+      ],
+      [
+        "Funciones clave",
+        "Lectura de archivos ZIM comprimidos con búsqueda de texto completo; servidor kiwix-serve que publica los contenidos por HTTP a toda la LAN; instalación en el servidor y acceso desde cualquier navegador; contenidos como Wikipedia en español, Wikilibros, Wikisource y otros."
+      ],
+      [
+        "Uso por perfil",
+        "Directivos: consulta normativa y de referencia. Docentes: apoyo a clases y consulta sin conexión. Estudiantes: investigación escolar y desarrollo de competencias de lectura crítica de fuentes."
+      ],
+      [
+        "Justificación frente al software propietario",
+        "Hace posible el acceso a conocimiento abierto donde no hay conectividad estable ni recursos para suscripciones; centraliza el contenido en el servidor y evita descargas repetidas por equipo; contribuye a reducir la brecha de primer y segundo nivel."
+      ],
+      [
+        "Limitaciones y mitigación",
+        "El contenido es una «fotografía» a una fecha de captura y puede quedar desactualizado: se actualiza en las ventanas de conectividad o por USB. Las versiones sin imágenes ahorran espacio pero reducen el material visual. Se debe enseñar a contrastar la información con otras fuentes."
+      ]
+    ],
+    [
+      [
+        "GCompris — suite educativa para niñez",
+        "GCompris — suite educativa para niñez"
+      ],
+      [
+        "Licencia",
+        "Software libre de la familia GNU (GPL/AGPL; verificar en la versión instalada); proyecto de la comunidad KDE."
+      ],
+      [
+        "Equivalente propietario",
+        "Suites educativas comerciales licenciadas por equipo o por institución."
+      ],
+      [
+        "Requisitos de referencia",
+        "Multiplataforma (Linux, Windows, macOS, Android); funciona en equipos modestos y sin conexión a Internet."
+      ],
+      [
+        "Funciones clave",
+        "Más de un centenar de actividades en áreas como lectoescritura, matemáticas, ciencias, geografía, lógica y habilidades básicas de manejo de teclado y ratón; interfaz y voces en español; configuración de dificultad y de actividades por nivel."
+      ],
+      [
+        "Uso por perfil",
+        "Directivos: referencia para la dotación de grados iniciales. Docentes: actividades de refuerzo, nivelación y atención a la diversidad. Estudiantes: práctica guiada y espacio de formación para Monitores que apoyan a grados menores."
+      ],
+      [
+        "Justificación frente al software propietario",
+        "Entrega un repertorio amplio de actividades sin costos de licencia por equipo ni dependencia de servicios en línea, se instala desde el repositorio local y se adapta al ritmo de cada estudiante."
+      ],
+      [
+        "Limitaciones y mitigación",
+        "Orientado principalmente a niñez temprana; su aprovechamiento depende de la planeación pedagógica del docente. Se articula con las planeaciones del módulo M4 y con la rúbrica de docentes."
+      ]
+    ],
+    [
+      [
+        "Mozilla Firefox — navegador web",
+        "Mozilla Firefox — navegador web"
+      ],
+      [
+        "Licencia",
+        "Licencia pública de Mozilla (MPL 2.0)."
+      ],
+      [
+        "Equivalente propietario",
+        "Navegadores propietarios integrados a servicios y cuentas de proveedores."
+      ],
+      [
+        "Uso en la Guía",
+        "Acceso al aula virtual (Moodle) y a Kiwix en la LAN; navegación segura (módulo M5) cuando exista conexión externa."
+      ],
+      [
+        "Justificación",
+        "Navegador de código abierto con configuración centralizable (políticas) y opciones de privacidad que apoyan el cumplimiento de la Ley 1581 de 2012; incluido en los repositorios de Linux Mint."
+      ]
+    ]
+  ]
+}
